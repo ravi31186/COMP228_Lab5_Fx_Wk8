@@ -74,12 +74,12 @@ public class Main extends Application {
         formPane.add(relocateBox, 1, 10);
 
         // Last company
-        formPane.add(new Label("Last company you worked for"), 0, 11);
+        CreateFormPane(formPane, "Last company you worked for", 0, 8);
 
         // Comments
-        formPane.add(new Label("Reference / Comments / Questions"), 0, 12);
+        CreateFormPane(formPane, "Reference / Comments / Questions", 0, 9);
 
-        // Row 10: Submit button
+        // Submit button
         Button sendBtn = new Button("Send Application");
         sendBtn.setOnAction(e -> System.out.println("Application Sent"));
         formPane.add(sendBtn, 1, 13);
