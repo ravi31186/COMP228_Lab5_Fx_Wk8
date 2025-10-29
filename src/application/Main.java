@@ -40,7 +40,7 @@ public class Main extends Application {
         titleLabel.setStyle("-fx-font-size: 18px; -fx-font-weight: bold;");
         formPane.add(titleLabel, 0, 0, 2, 1);
 
-        // Name Fields (label on top)
+        // Name Fields
         CreateFormPane(formPane, "First name *", 0, 1);
         CreateFormPane(formPane, "Last name *", 1, 1);
 
